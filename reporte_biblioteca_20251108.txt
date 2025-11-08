@@ -1,0 +1,8 @@
+=== ESTADÍSTICAS DE BIBLIOTECA ===
+Total de libros: 10
+Libros prestados: 3
+Libros disponibles: 7
+Usuarios activos: 5
+Multas pendientes: $110,000
+Categoría más popular: Técnico (2 préstamos)
+Usuario más activo: Juan Pérez (2 préstamos)

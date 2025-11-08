@@ -1,0 +1,171 @@
+{
+  "libros": [
+    {
+      "isbn": "978-1-12345-678-1",
+      "titulo": "Fundamentos de Python",
+      "autor": "Juan Pérez",
+      "año_publicacion": 2018,
+      "categoria": "Técnico",
+      "disponible": false
+    },
+    {
+      "isbn": "978-2-23456-789-2",
+      "titulo": "Historias del Mundo",
+      "autor": "María Gómez",
+      "año_publicacion": 2005,
+      "categoria": "Historia",
+      "disponible": true
+    },
+    {
+      "isbn": "978-3-34567-890-3",
+      "titulo": "Arte y Diseño",
+      "autor": "Ana Ruiz",
+      "año_publicacion": 2012,
+      "categoria": "Arte",
+      "disponible": false
+    },
+    {
+      "isbn": "978-4-45678-901-4",
+      "titulo": "Ciencia para Todos",
+      "autor": "Carlos Díaz",
+      "año_publicacion": 2020,
+      "categoria": "Ciencia",
+      "disponible": true
+    },
+    {
+      "isbn": "978-5-56789-012-5",
+      "titulo": "Ficción Moderna",
+      "autor": "Laura Méndez",
+      "año_publicacion": 2015,
+      "categoria": "Ficción",
+      "disponible": false
+    },
+    {
+      "isbn": "978-6-67890-123-6",
+      "titulo": "Programación Avanzada",
+      "autor": "Luis Torres",
+      "año_publicacion": 2021,
+      "categoria": "Técnico",
+      "disponible": true
+    },
+    {
+      "isbn": "978-7-78901-234-7",
+      "titulo": "Historia de la Ciencia",
+      "autor": "Marta León",
+      "año_publicacion": 1998,
+      "categoria": "Historia",
+      "disponible": true
+    },
+    {
+      "isbn": "978-8-89012-345-8",
+      "titulo": "Técnicas de Investigación",
+      "autor": "Pedro Alvar",
+      "año_publicacion": 2010,
+      "categoria": "Técnico",
+      "disponible": true
+    },
+    {
+      "isbn": "978-9-90123-456-9",
+      "titulo": "Relatos Cortos",
+      "autor": "Diana Vega",
+      "año_publicacion": 2000,
+      "categoria": "Ficción",
+      "disponible": true
+    },
+    {
+      "isbn": "978-0-01234-567-0",
+      "titulo": "Introducción al Arte",
+      "autor": "Sergio Luna",
+      "año_publicacion": 1995,
+      "categoria": "Arte",
+      "disponible": true
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1000,
+      "nombre": "Juan Pérez",
+      "email": "juan.perez@example.com",
+      "fecha_registro": "2024-08-01T10:00:00",
+      "prestados": [
+        "978-1-12345-678-1"
+      ]
+    },
+    {
+      "id": 1001,
+      "nombre": "María Gómez",
+      "email": "maria.gomez@example.com",
+      "fecha_registro": "2024-09-15T11:20:00",
+      "prestados": [
+        "978-3-34567-890-3"
+      ]
+    },
+    {
+      "id": 1002,
+      "nombre": "Ana Ruiz",
+      "email": "ana.ruiz@example.com",
+      "fecha_registro": "2024-10-05T09:30:00",
+      "prestados": []
+    },
+    {
+      "id": 1003,
+      "nombre": "Carlos Díaz",
+      "email": "carlos.diaz@example.com",
+      "fecha_registro": "2024-11-01T08:45:00",
+      "prestados": [
+        "978-5-56789-012-5"
+      ]
+    },
+    {
+      "id": 1004,
+      "nombre": "Laura Méndez",
+      "email": "laura.mendez@example.com",
+      "fecha_registro": "2024-12-12T14:10:00",
+      "prestados": []
+    }
+  ],
+  "prestamos": [
+    {
+      "usuario_id": 1000,
+      "isbn": "978-1-12345-678-1",
+      "fecha_prestamo": "2025-10-01T09:00:00",
+      "estado": "Activo"
+    },
+    {
+      "usuario_id": 1000,
+      "isbn": "978-2-23456-789-2",
+      "fecha_prestamo": "2025-09-15T10:00:00",
+      "estado": "Devuelto"
+    },
+    {
+      "usuario_id": 1001,
+      "isbn": "978-3-34567-890-3",
+      "fecha_prestamo": "2025-09-20T12:00:00",
+      "estado": "Activo"
+    },
+    {
+      "usuario_id": 1002,
+      "isbn": "978-4-45678-901-4",
+      "fecha_prestamo": "2025-07-10T15:00:00",
+      "estado": "Vencido"
+    },
+    {
+      "usuario_id": 1003,
+      "isbn": "978-5-56789-012-5",
+      "fecha_prestamo": "2025-10-20T09:30:00",
+      "estado": "Activo"
+    },
+    {
+      "usuario_id": 1004,
+      "isbn": "978-6-67890-123-6",
+      "fecha_prestamo": "2025-08-01T11:00:00",
+      "estado": "Devuelto"
+    },
+    {
+      "usuario_id": 1001,
+      "isbn": "978-7-78901-234-7",
+      "fecha_prestamo": "2025-09-01T14:00:00",
+      "estado": "Vencido"
+    }
+  ]
+}
